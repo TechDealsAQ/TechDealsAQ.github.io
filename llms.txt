@@ -1,6 +1,6 @@
 # TechDealsAQ
 
-> Today's best Amazon tech deals, checked against real price history. Power banks and chargers, tablets, laptops, monitors, headphones and earbuds, gaming keyboards and mice, and SSDs and PC parts. Every deal is compared with its 90-day median Amazon price (Keepa price history), never an inflated List Price or MSRP, and each card shows the time its price was verified (Pacific Time).
+> Today's best Amazon tech deals, checked against real price history. Power banks and chargers, tablets, laptops, monitors, headphones and earbuds, gaming keyboards and mice, SSDs and PC parts, plus smart TVs, smartwatches, phones, consoles, robot vacuums, cameras and GPUs. Every deal is compared with its 90-day median Amazon price (Keepa price history), never an inflated List Price or MSRP, and each card shows the time its price was verified (Pacific Time).
 
 ## Live deals
 - [Today's verified Amazon tech deals](https://techdealsaq.com/): All live deals, refreshed about every 15 minutes, with price, Typical (90-day median) price, savings, prior lows, rating, and price-check time.
@@ -13,6 +13,19 @@
 - [Tablet deals](https://techdealsaq.com/deals/tablets/): Live Amazon tablet deals on iPad, Galaxy Tab, Fire and more, each checked against its 90-day median price before it's posted.
 - [Laptop deals](https://techdealsaq.com/deals/laptops/): Live Amazon laptop deals — MacBook, gaming and everyday laptops — verified against 90-day price history, never MSRP.
 - [Power bank & charger deals](https://techdealsaq.com/deals/power-chargers/): Live Amazon deals on power banks, USB-C chargers and cables from Anker, UGREEN, Belkin and more, checked against 90-day price history.
+- [Smart TV deals](https://techdealsaq.com/deals/smart-tvs/): Live Amazon smart TV deals on Samsung, LG, Sony, TCL, Hisense and more, each checked against its 90-day median price, never List Price.
+- [Smartwatch & fitness tracker deals](https://techdealsaq.com/deals/smartwatches-fitness-trackers/): Live Amazon deals on Apple Watch, Galaxy Watch, Garmin, Fitbit and other fitness trackers, verified against each model's 90-day median price.
+- [Unlocked smartphone deals](https://techdealsaq.com/deals/unlocked-smartphones/): Live Amazon deals on unlocked iPhone, Samsung Galaxy, Google Pixel and Motorola phones, checked against 90-day price history before they're posted.
+- [Gaming console & handheld deals](https://techdealsaq.com/deals/gaming-consoles/): Live Amazon deals on PlayStation 5, Xbox Series X|S, Nintendo Switch and handheld consoles, verified against their 90-day median price.
+- [Robot vacuum deals](https://techdealsaq.com/deals/robot-vacuums/): Live Amazon robot vacuum deals on iRobot Roomba, Roborock, Shark, eufy and Dreame, each checked against its 90-day median price.
+- [Streaming device deals](https://techdealsaq.com/deals/streaming-devices/): Live Amazon deals on Fire TV Stick, Roku, Chromecast with Google TV, Apple TV and Nvidia Shield, verified against 90-day price history.
+- [Prebuilt gaming PC deals](https://techdealsaq.com/deals/prebuilt-gaming-pcs/): Live Amazon prebuilt gaming PC deals from CyberPowerPC, Skytech, iBUYPOWER, MSI, ASUS and more, measured against the 90-day median, not inflated list prices.
+- [Security camera & video doorbell deals](https://techdealsaq.com/deals/security-cameras-doorbells/): Live Amazon deals on Ring, Blink, eufy, Arlo and Wyze security cameras and video doorbells, each checked against its 90-day median price.
+- [Camera & action cam deals](https://techdealsaq.com/deals/cameras-action-cams/): Live Amazon deals on mirrorless and compact cameras plus GoPro, DJI and Insta360 action cams, verified against 90-day price history.
+- [Console controller deals](https://techdealsaq.com/deals/console-controllers/): Live Amazon deals on PS5 DualSense, Xbox wireless and Nintendo Switch Pro controllers, checked against each model's 90-day median price.
+- [Soundbar deals](https://techdealsaq.com/deals/soundbars/): Live Amazon soundbar deals on Sonos, Bose, Samsung, LG, Sony and Vizio, each verified against its 90-day median price.
+- [Kindle & e-reader deals](https://techdealsaq.com/deals/e-readers-kindle/): Live Amazon deals on Kindle, Kindle Paperwhite, Kindle Scribe, Kobo and other e-readers, verified against 90-day price history.
+- [Graphics card (GPU) deals](https://techdealsaq.com/deals/graphics-cards/): Live Amazon graphics card deals on NVIDIA GeForce and AMD Radeon GPUs, held to a strict 25% under the 90-day median price.
 
 ## Guides
 - [Is This Amazon Tech Deal Real? 90-Day Low vs All-Time Low](https://techdealsaq.com/guides/is-this-amazon-tech-deal-real/): How to tell a real Amazon tech deal from a fake “% off”, what our labels mean, and a 60-second price-history check.
