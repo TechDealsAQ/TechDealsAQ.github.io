@@ -1,0 +1,26 @@
+# TechDealsAQ
+
+> Today's best Amazon tech deals, checked against real price history. Power banks and chargers, tablets, laptops, monitors, headphones and earbuds, gaming keyboards and mice, and SSDs and PC parts. Every deal is compared with its 90-day median Amazon price (Keepa price history), never an inflated List Price or MSRP, and each card shows the time its price was verified (Pacific Time).
+
+## Live deals
+- [Today's verified Amazon tech deals](https://techdealsaq.com/): All live deals, refreshed about every 15 minutes, with price, Typical (90-day median) price, savings, prior lows, rating, and price-check time.
+
+## Deal categories
+- [Gaming keyboard & mouse deals](https://techdealsaq.com/deals/gaming-keyboards-mice/): Live Amazon deals on gaming keyboards and mice from Logitech, Razer, Corsair, HyperX and more, each checked against its 90-day median price.
+- [Monitor deals](https://techdealsaq.com/deals/monitors/): Live Amazon monitor deals — gaming, 4K, ultrawide and OLED — verified against each model's 90-day median price, never List Price.
+- [SSD & PC parts deals](https://techdealsaq.com/deals/ssds-pc-parts/): Live Amazon deals on SSDs, CPUs, GPUs and PC parts, checked against 90-day price history so you only see real drops.
+- [Headphone & earbud deals](https://techdealsaq.com/deals/audio-headphones/): Live Amazon deals on headphones and earbuds from Sony, JBL, Samsung, Apple and more, verified against each model's 90-day median price.
+- [Tablet deals](https://techdealsaq.com/deals/tablets/): Live Amazon tablet deals on iPad, Galaxy Tab, Fire and more, each checked against its 90-day median price before it's posted.
+- [Laptop deals](https://techdealsaq.com/deals/laptops/): Live Amazon laptop deals — MacBook, gaming and everyday laptops — verified against 90-day price history, never MSRP.
+- [Power bank & charger deals](https://techdealsaq.com/deals/power-chargers/): Live Amazon deals on power banks, USB-C chargers and cables from Anker, UGREEN, Belkin and more, checked against 90-day price history.
+
+## Guides
+- [Is This Amazon Tech Deal Real? 90-Day Low vs All-Time Low](https://techdealsaq.com/guides/is-this-amazon-tech-deal-real/): How to tell a real Amazon tech deal from a fake “% off”, what our labels mean, and a 60-second price-history check.
+
+## How deals are verified
+- Typical price = the 90-day median of Amazon's own selling price (Keepa). Percent off is always measured against Typical, not List Price.
+- "Lowest price tracked" = at or below the lowest Amazon-sold price on record for that exact ASIN. "Lowest in 90 days" = at or below the lowest Amazon-sold price in the prior 90 days.
+- Prices are re-checked right before posting; the price on Amazon at checkout applies.
+
+## Disclosure
+- As an Amazon Associate, TechDealsAQ earns from qualifying purchases. Links to Amazon are affiliate links. No tracking cookies or analytics.
