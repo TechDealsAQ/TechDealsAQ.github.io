@@ -45,4 +45,6 @@
 - Prices are re-checked right before posting; the price on Amazon at checkout applies.
 
 ## Disclosure
-- As an Amazon Associate, TechDealsAQ earns from qualifying purchases. Links to Amazon are affiliate links. No tracking cookies or analytics.
+- As an Amazon Associate, TechDealsAQ earns from qualifying purchases. Links to Amazon are affiliate links. We may also earn from other affiliate programs (Impact, CJ, Rakuten, eBay Partner Network).
+- [Privacy policy](https://techdealsaq.com/privacy/): What we collect (optional newsletter only), affiliate cookies, and GitHub Pages hosting logs.
+- [Affiliate disclosure](https://techdealsaq.com/disclosure/): How we label affiliate links and which programs we use.
