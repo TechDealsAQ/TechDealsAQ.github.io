@@ -30,6 +30,15 @@
 ## Guides
 - [Is This Amazon Tech Deal Real? 90-Day Low vs All-Time Low](https://techdealsaq.com/guides/is-this-amazon-tech-deal-real/): How to tell a real Amazon tech deal from a fake “% off”, what our labels mean, and a 60-second price-history check.
 
+## Buying guides
+- [All buying guides](https://techdealsaq.com/guides/): Index of plain-English tech buying guides.
+- [Best Power Banks Under $50](https://techdealsaq.com/guides/best-power-banks-under-50/): How to pick a power bank under $50: capacity, output watts, USB-C and travel rules, plus today's verified Amazon power bank price drops.
+- [Best Budget 1440p Monitors for Gaming and Work](https://techdealsaq.com/guides/best-budget-1440p-monitors/): What to check when buying a budget 1440p (QHD) monitor: panel type, refresh rate, size and ports, plus current verified Amazon 1440p monitor deals.
+- [Best Gaming Mice Under $50](https://techdealsaq.com/guides/best-gaming-mice-under-50/): How to choose a gaming mouse under $50: weight, shape, wireless vs wired, sensor and battery, plus today's verified Amazon gaming mouse deals.
+- [Best Gaming Keyboards Under $50](https://techdealsaq.com/guides/best-gaming-keyboards-under-50/): How to choose a gaming keyboard under $50: mechanical vs membrane, size, switches and wired vs wireless, plus current verified Amazon keyboard deals.
+- [Best Headphones and Earbuds Under $50](https://techdealsaq.com/guides/best-headphones-and-earbuds-under-50/): How to choose headphones or earbuds under $50: fit, battery, noise cancelling, microphone and Bluetooth, plus today's verified Amazon audio deals.
+- [Best USB-C Chargers Under $40](https://techdealsaq.com/guides/best-usb-c-chargers-under-40/): How to choose a USB-C wall charger under $40: wattage, multiple ports, GaN and cables, plus today's verified Amazon charger deals.
+
 ## How deals are verified
 - Typical price = the 90-day median of Amazon's own selling price (Keepa). Percent off is always measured against Typical, not List Price.
 - "Lowest price tracked" = at or below the lowest Amazon-sold price on record for that exact ASIN. "Lowest in 90 days" = at or below the lowest Amazon-sold price in the prior 90 days.
