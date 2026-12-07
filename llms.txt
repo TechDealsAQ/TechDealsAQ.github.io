@@ -3,7 +3,7 @@
 > Today's best Amazon tech deals, checked against real price history. Power banks and chargers, tablets, laptops, monitors, headphones and earbuds, gaming keyboards and mice, SSDs and PC parts, plus smart TVs, smartwatches, phones, consoles, robot vacuums, cameras and GPUs. Every deal is compared with its 90-day median Amazon price (Keepa price history), never an inflated List Price or MSRP, and each card shows the time its price was verified (Pacific Time).
 
 ## Live deals
-- [Today's verified Amazon tech deals](https://techdealsaq.com/): All live deals, refreshed about every 15 minutes, with price, Typical (90-day median) price, savings, prior lows, rating, and price-check time.
+- [Today's verified Amazon tech deals](https://techdealsaq.com/): All live deals, refreshed about every 15 minutes, with price, Typical (90-day median) price, savings, prior lows, and price-check time.
 
 ## Deal categories
 - [Gaming keyboard & mouse deals](https://techdealsaq.com/deals/gaming-keyboards-mice/): Live Amazon deals on gaming keyboards and mice from Logitech, Razer, Corsair, HyperX and more, each checked against its 90-day median price.
