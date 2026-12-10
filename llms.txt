@@ -40,7 +40,7 @@
 - [Best USB-C Chargers Under $40](https://techdealsaq.com/guides/best-usb-c-chargers-under-40/): How to choose a USB-C wall charger under $40: wattage, multiple ports, GaN and cables, plus today's verified Amazon charger deals.
 
 ## How deals are verified
-- Typical price = the 90-day median of Amazon's own selling price (Keepa). Percent off is always measured against Typical, not List Price.
+- Median price = the 90-day median of Amazon's own selling price (Keepa). Percent off is always measured against the 90-day median, not List Price.
 - "Lowest price tracked" = at or below the lowest Amazon-sold price on record for that exact ASIN. "Lowest in 90 days" = at or below the lowest Amazon-sold price in the prior 90 days.
 - Prices are re-checked right before posting; the price on Amazon at checkout applies.
 
