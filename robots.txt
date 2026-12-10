@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://techdealsaq.com/sitemap.xml
+Sitemap: https://bluekoimedia.com/tech/sitemap.xml
