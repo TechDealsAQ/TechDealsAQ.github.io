@@ -214,9 +214,9 @@ twq('config','rmys4');
 <section id=live-deals aria-labelledby=live-heading><h2 id=live-heading>Current deals: USB-C chargers up to $40</h2>
 <p>These come from the Blue Koi Deals deal feed, so each price already beat its 90-day median or reached a verified low when we checked it. We have not tested these products, and this is a list of current price drops, not a ranking. Check the full specs on the Amazon listing before you buy. <a href='/guides/is-this-amazon-tech-deal-real/'>How we verify deals</a>.</p>
 <p class=disc>#ad · Affiliate links—we may earn a commission on qualifying Amazon purchases at no extra cost to you.</p>
-<p class=small>1 USB-C chargers at $40 or less · newest price check Dec 10, 10:46 AM PT. Prices change; the price on Amazon at checkout applies.</p><div class=grid><article class='deal' id='deal-B0DCZHPM7K' data-asin='B0DCZHPM7K' data-cat='power' data-price='11.53' data-pct='52' data-savings='0' data-ts='1796928405' data-score='94.4' data-rating='4.3' data-low='1' data-old='0' data-search='amazon basics 65w fast charging usb-c gan wall charger, 1-port pd 3.1, compact with foldable plug for laptops, tablets, phones, black amazon basics b0dczhpm7k power banks &amp; chargers'>
+<p class=small>1 USB-C chargers at $40 or less · newest price check Dec 10, 10:46 AM PT. Prices change; the price on Amazon at checkout applies.</p><div class=grid><article class='deal' id='deal-B0DCZHPM7K' data-asin='B0DCZHPM7K' data-cat='power' data-price='11.53' data-pct='52' data-ts='1796928405' data-low='1' data-old='0' data-search='amazon basics 65w fast charging usb-c gan wall charger, 1-port pd 3.1, compact with foldable plug for laptops, tablets, phones, black amazon basics b0dczhpm7k power banks &amp; chargers'>
 <a class='media has-card' href='https://www.amazon.com/dp/B0DCZHPM7K?tag=bluekoideals-20' target=_blank rel='sponsored nofollow noopener' tabindex=-1 aria-hidden=true><img src='/img/cards/t/B0DCZHPM7K-1796928403.jpg' alt='Amazon Basics 65W Fast Charging USB-C GaN Wall Charger: Blue Koi Deals deal card' width=240 height=240 loading=lazy decoding=async></a>
-<div class=info><div class=badges><a class='vb atl' href='/guides/is-this-amazon-tech-deal-real/#badges' title='What does “Lowest price tracked” mean?'>Lowest price tracked</a><span class=pct>-52%</span></div><div class=kick><span>🔌 Power banks &amp; chargers</span><span class=brandpill>Amazon Basics</span></div>
+<div class=info><div class=badges><a class='vb atl' href='/guides/is-this-amazon-tech-deal-real/#badges' title='What does “💙 All-time low” mean?'>💙 All-time low</a><span class=pct>-52%</span></div><div class=kick><span>🔌 Power banks &amp; chargers</span><span class=brandpill>Amazon Basics</span></div>
 <h3 class=title>Amazon Basics 65W Fast Charging USB-C GaN Wall Charger</h3>
 <div class=pricing><span class=now>$11.53</span></div></div>
 
@@ -299,8 +299,8 @@ function match(c){var s=c.dataset,p=+s.price;
  if(st.f.fresh&&(Date.now()/1000-(+s.ts))>86400)return false;
  if(st.f.saved&&saved.indexOf(s.asin)<0)return false;
  return true;}
-var keys={'new':function(c){return -c.dataset.ts;},'save':function(c){return -c.dataset.savings;},'pct':function(c){return -c.dataset.pct;},
- 'price':function(c){return +c.dataset.price;},'score':function(c){return -(+c.dataset.score||0)*10-(+c.dataset.rating||0);}};
+var keys={'new':function(c){return -c.dataset.ts;},'pct':function(c){return -c.dataset.pct;},
+ 'price':function(c){return +c.dataset.price;}};
 function active(){if(st.cat!=='all'||st.q)return true;for(var k in st.f){if(st.f[k])return true;}return false;}
 function apply(){if(!grid)return;var k=keys[st.sort]||keys['new'];
  var list=cards.slice().sort(function(a,b){return (k(a)-k(b))||(b.dataset.ts-a.dataset.ts);});
