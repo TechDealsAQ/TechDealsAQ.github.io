@@ -1,9 +1,9 @@
 # Blue Koi Deals
 
-> Today's best Amazon tech deals, checked against real price history. Power banks and chargers, tablets, laptops, monitors, headphones and earbuds, gaming keyboards and mice, SSDs and PC parts, plus smart TVs, smartwatches, phones, consoles, robot vacuums, cameras and GPUs. Every deal is compared with its 90-day median Amazon price (Keepa price history), never an inflated List Price or MSRP, and each card shows the time its price was verified (Pacific Time).
+> Today's best Amazon tech deals, checked against real price history. Power banks and chargers, tablets, laptops, monitors, headphones and earbuds, gaming keyboards and mice, SSDs and PC parts, plus smart TVs, smartwatches, phones, consoles, robot vacuums, cameras and GPUs. Every deal is compared with its 90-day median Amazon price (Keepa price history), never an inflated List Price or MSRP, and each card shows the time its price was checked (Pacific Time).
 
 ## Live deals
-- [Today's verified Amazon tech deals](https://bluekoimedia.com/tech/): All live deals, refreshed about every 15 minutes, with the current price, percent off, claim (all-time low / lowest in 90 days), and price-check time.
+- [Today's verified Amazon tech deals](https://bluekoimedia.com/tech/): All live deals, refreshed about every 15 minutes, with the current price, percent off, koi tag (💙 all-time low / 🐟 90-day low / 🌊 lightning deal), and price-check time.
 
 ## Deal categories
 - [Gaming keyboard & mouse deals](https://bluekoimedia.com/tech/deals/gaming-keyboards-mice/): Live Amazon deals on gaming keyboards and mice from Logitech, Razer, Corsair, HyperX and more, each checked against its 90-day median price.
@@ -41,7 +41,7 @@
 
 ## How deals are verified
 - Median price = the 90-day median of Amazon's own selling price (Keepa). Percent off is always measured against the 90-day median, not List Price.
-- "Lowest price tracked" = at or below the lowest Amazon-sold price on record for that exact ASIN. "Lowest in 90 days" = at or below the lowest Amazon-sold price in the prior 90 days.
+- "💙 All-time low" = at or below the lowest Amazon-sold price on record for that exact ASIN. "🐟 90-day low" = at or below the lowest Amazon-sold price in the prior 90 days. "🌊 Lightning deal" = a time-limited Amazon Lightning Deal.
 - Prices are re-checked right before posting; the price on Amazon at checkout applies.
 
 ## Disclosure
