@@ -1,9 +1,14 @@
 # Blue Koi Deals
 
-> Today's best Amazon tech deals, checked against real price history. Power banks and chargers, tablets, laptops, monitors, headphones and earbuds, gaming keyboards and mice, SSDs and PC parts, plus smart TVs, smartwatches, phones, consoles, robot vacuums, cameras and GPUs. Every deal is compared with its 90-day median Amazon price (Keepa price history), never an inflated List Price or MSRP, and each card shows the time its price was checked (Pacific Time).
+> Tech comparisons that open with the bottom line, plus a live feed of Amazon deals. Today's best Amazon tech deals, checked against real price history. Power banks and chargers, tablets, laptops, monitors, headphones and earbuds, gaming keyboards and mice, SSDs and PC parts, plus smart TVs, smartwatches, phones, consoles, robot vacuums, cameras and GPUs. Every deal is compared with its 90-day median Amazon price (Keepa price history), never an inflated List Price or MSRP, and each card shows the time its price was checked (Pacific Time).
+
+## Reviews and comparisons
+- [Home](https://bluekoimedia.com/tech/): Featured tech comparisons, browse-by-category links and a short strip of live deals.
+- [All comparisons](https://bluekoimedia.com/tech/compare/): Head-to-head tech comparisons. Each opens with the bottom line, then the research and sources. They are compiled from specs and published reviews, not hands-on testing.
+- [iPhone 18 Pro Max vs Galaxy S26 Ultra: Which $1,299 Flagship Should You Buy?](https://bluekoimedia.com/tech/compare/iphone-18-pro-max-vs-galaxy-s26-ultra/): iPhone 18 Pro Max vs Galaxy S26 Ultra: both start at $1,299. See specs, cameras, battery and software side by side to find the flagship that fits you.
 
 ## Live deals
-- [Today's verified Amazon tech deals](https://bluekoimedia.com/tech/): All live deals, refreshed about every 15 minutes, with the current price, percent off, koi tag (💙 all-time low / 🐟 90-day low / 🌊 lightning deal), and price-check time.
+- [Today's verified Amazon tech deals](https://bluekoimedia.com/tech/deals/): All live deals, refreshed about every 15 minutes, with the current price, percent off, koi tag (💙 all-time low / 🐟 90-day low / 🌊 lightning deal), and price-check time.
 
 ## Deal categories
 - [Gaming keyboard & mouse deals](https://bluekoimedia.com/tech/deals/gaming-keyboards-mice/): Live Amazon deals on gaming keyboards and mice from Logitech, Razer, Corsair, HyperX and more, each checked against its 90-day median price.
