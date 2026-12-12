@@ -1,6 +1,6 @@
 # Blue Koi Deals
 
-> Tech comparisons that open with the bottom line, plus a live feed of Amazon deals. Today's best Amazon tech deals, checked against real price history. Power banks and chargers, tablets, laptops, monitors, headphones and earbuds, gaming keyboards and mice, SSDs and PC parts, plus smart TVs, smartwatches, phones, consoles, robot vacuums, cameras and GPUs. Every deal is compared with its 90-day median Amazon price (Keepa price history), never an inflated List Price or MSRP, and each card shows the time its price was checked (Pacific Time).
+> Tech comparisons that open with the bottom line, plus a live feed of Amazon deals. Today's best Amazon tech deals, re-checked and timestamped. Power banks and chargers, tablets, laptops, monitors, headphones and earbuds, gaming keyboards and mice, SSDs and PC parts, plus smart TVs, smartwatches, phones, consoles, robot vacuums, cameras and GPUs. Every deal is compared with its 90-day median Amazon price (Keepa price history), never an inflated List Price or MSRP, and each card shows the time its price was checked (Pacific Time).
 
 ## Reviews and comparisons
 - [Home](https://bluekoimedia.com/tech/): Featured tech comparisons, browse-by-category links and a short strip of live deals.
